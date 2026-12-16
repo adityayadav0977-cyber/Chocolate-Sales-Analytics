@@ -1,5 +1,3 @@
-# Chocolate-Sales-Analytics
-SQL-based analysis of chocolate sales covering time analysis, customer segmentation, product performance, and revenue trends.
 🍫 Sales Analytics (SQL Project)
 📌 Overview
 This project analyzes chocolate sales data using SQL to uncover insights across customers, products, and revenue trends.
